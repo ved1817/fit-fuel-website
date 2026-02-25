@@ -1,0 +1,67 @@
+body{
+    background-color: white;
+    color: black;
+}
+p {
+      font-family: 'Times New Roman', Times, serif;
+      font-size: 25px;
+    }
+h3 {
+      font-family: 'Times New Roman', Times, serif;
+      font-size: 25px;
+    }
+    h2{color: black;}
+
+td { 
+    text-align: left;
+}
+.btn{
+  display: inline-block;
+  width:"80px";
+  margin: 0 auto;
+}
+
+
+
+.topnav a
+{
+color: black;
+text-align:center;
+padding: 14px 16px;
+font-size:18px;
+}
+
+.topnav a:hover
+{
+background-color: lightpink;
+color:black;
+font-weight:bold;
+}
+
+.form-container {
+    width: 40%;       
+    margin: 0 auto; 
+}
+
+form {
+    width: 100%;
+}
+
+.btn {
+    width: 100%;    
+    padding: 8px;
+    box-sizing: border-box;
+}
+.btn
+{
+  background-color: white;
+  width: 100%;
+  font-weight: 500;
+  border: 1px solid black;
+  padding: 5px;
+  margin: 10px 0; 
+  text-align: left; 
+  border-radius: 4px;
+  cursor: pointer;
+  transition:all 0.2s;
+}
